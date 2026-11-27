@@ -2,7 +2,7 @@
 
 A lightweight, runnable enterprise workflow application demonstrating employee onboarding requests, manager approvals, automatic IT task generation, SLA dates, notifications, task tracking and an audit trail.
 
-> **Important:** This is a ServiceNow-inspired local portfolio prototype. It is not a live ServiceNow application, does not connect to a ServiceNow instance, and does not perform real account/device provisioning. Use it to demonstrate transferable workflow and JavaScript skills. Do not describe it as ServiceNow platform experience unless you separately implement it in a ServiceNow developer instance.
+> **Important:** This is a ServiceNow-inspired local portfolio prototype. It is not a live ServiceNow application, does not connect to a ServiceNow instance, and does not perform real account/device provisioning.
 
 ## Requirements
 - Node.js 18 or newer
