@@ -63,16 +63,6 @@ The first run creates `data.json` with two demo requests. All changes are saved 
 | Request history | Activity stream / audit history |
 | Operational reporting | Reports and dashboards |
 
-## Suggested portfolio description (only after you have run and tested it)
-**OnboardFlow: Employee Onboarding & IT Provisioning Automation | JavaScript, Node.js, REST APIs, HTML, CSS**
-- Built an employee onboarding workflow portal with request submission, manager approvals and automatically generated IT provisioning tasks.
-- Implemented REST endpoints, task-state transitions, SLA due dates, notifications and an audit trail with persistent data storage.
-
-## Suggested demo talking points
-- Why onboarding requires coordination between HR, managers, identity/access, hardware and application support.
-- How approval gates prevent provisioning tasks from starting before authorization.
-- How task completion rolls up to the parent onboarding request.
-- How the audit trail improves traceability and troubleshooting.
 - What would change when implementing this workflow natively in ServiceNow.
 
 ## Limitations / production hardening
